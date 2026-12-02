@@ -1,0 +1,380 @@
+header {
+    color: white;
+    font-style: arial;
+    text-align: center;
+}
+
+body {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/025/466/198/original/cyber-security-technology-concept-in-the-shape-of-sphere-with-hexagon-pattern-in-wireframe-hand-information-protect-and-safe-cyber-data-security-or-network-security-idea-illustration-vector.jpg);
+}
+
+#intro {
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.VB9WWK9W2rJcEe1XIZsvAgHaEJ?r=0&w=626&h=351&rs=1&pid=ImgDetMain&o=7&rm=3);
+    color: white;
+    padding: 10px;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    position: absolute;
+    left: 100px;
+}
+
+#cyber {
+    background-image: url(https://tse4.mm.bing.net/th/id/OIP.4mlPtCIGHuwYbMEYRvNo-gHaEP?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+    color: white;
+    padding: 10px;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    position: absolute;
+    top: 300px;
+    left: 800px;
+    
+}
+#conclusion {
+    background-image: url(https://www.exemplifygroup.com/wp-content/uploads/2020/05/shutterstock_739310431.jpg);
+    color: #CBD5E1;
+    width: 400px;
+    padding: 10px;
+    height: 500px;
+    border-radius: 10px;
+    position: absolute;
+    top: 500px;
+    left: 100px;
+
+
+
+}
+
+#essential {
+    background-image: url(https://cdn.guardian.ng/wp-content/uploads/2025/06/cybersecurity-.jpg);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+
+#password {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+
+#enable {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#links {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#software {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#protection {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#secure {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#files {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#devices {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+body {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    background-color: rgba(2, 20, 50, 0.7);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #38BDF8;
+}
+
+#real {
+    background-image: url(https://cdn.guardian.ng/wp-content/uploads/2025/06/cybersecurity-.jpg);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#fake {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#email {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#reference {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    width: 400px;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    margin: 0 auto;
+}
+footer {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    width: 400px;
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: left;
+    margin: 0 auto;
+}
+
+#common {
+    background-image: url(https://cdn.guardian.ng/wp-content/uploads/2025/06/cybersecurity-.jpg);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+
+#phishing {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+
+#Malware {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#attack {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#theft {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#risks {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#data {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#importance {
+    background-image: url(https://cdn.guardian.ng/wp-content/uploads/2025/06/cybersecurity-.jpg);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#include {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#personal {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#prevention {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#academic {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#usage {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
+#skills {
+    background-image: url(https://cdn.prod.website-files.com/64945c3b6498f55f8967ddbd/66cc4fa3236d6014094cfd10_cyber-security-awareness.webp);
+    color: white;
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    margin: 0 auto;
+}
